@@ -46,7 +46,7 @@ RUN expected_sha=$(awk '{print $1}' "/tmp/dotnet-sdk-${DOTNET9_VERSION}-linux-x6
 
 # --- .NET SDK 10 (bypasses dotnet-install.sh) ----------------------------
 # renovate: datasource=dotnet-version depName=dotnet-sdk
-ENV DOTNET10_VERSION=10.0.404
+ENV DOTNET10_VERSION=10.0.405
 
 ADD https://builds.dotnet.microsoft.com/dotnet/Sdk/${DOTNET10_VERSION}/dotnet-sdk-${DOTNET10_VERSION}-linux-x64.tar.gz /tmp/
 ADD https://builds.dotnet.microsoft.com/dotnet/Sdk/${DOTNET10_VERSION}/dotnet-sdk-${DOTNET10_VERSION}-linux-x64.tar.gz.sha512 /tmp/
@@ -69,7 +69,7 @@ RUN install -m 0755 -d /etc/apt/keyrings && \
 
 # --- uv ------------------------------------------------------------------
 # renovate: datasource=github-releases depName=astral-sh/uv
-ENV UV_VERSION=0.13.12
+ENV UV_VERSION=0.13.13
 
 ADD https://github.com/astral-sh/uv/releases/download/${UV_VERSION}/uv-x86_64-unknown-linux-gnu.tar.gz /tmp/uv.tar.gz
 ADD https://github.com/astral-sh/uv/releases/download/${UV_VERSION}/uv-x86_64-unknown-linux-gnu.tar.gz.sha256 /tmp/uv.tar.gz.sha256

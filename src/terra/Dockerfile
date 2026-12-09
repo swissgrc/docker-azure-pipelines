@@ -80,7 +80,7 @@ ENV LIBCURL4_GNUTLS_DEV_VERSION=8.14.1-2+deb13u7
 # renovate: datasource=custom.debian depName=libexpat1-dev versioning=deb
 ENV LIBEXPAT1_DEV_VERSION=2.9.0-1~deb13u1
 # renovate: datasource=custom.debian depName=libssl-dev versioning=deb
-ENV LIBSSL_DEV_VERSION=3.5.9-1~deb13u1
+ENV LIBSSL_DEV_VERSION=3.5.10-1~deb13u1
 # renovate: datasource=custom.debian depName=zlib1g-dev versioning=deb
 ENV ZLIB1G_DEV_VERSION=1:1.3.dfsg+really1.3.1-1+deb13u1
 
@@ -161,7 +161,7 @@ RUN GNUPGHOME="$(mktemp -d)" && export GNUPGHOME && \
 
 # --- Copilot CLI ----------------------------------------------------------
 # renovate: datasource=github-releases depName=github/copilot-cli extractVersion=^v(?<version>.*)$
-ENV COPILOT_VERSION=1.0.121
+ENV COPILOT_VERSION=1.0.123
 
 RUN base="https://github.com/github/copilot-cli/releases/download/v${COPILOT_VERSION}" && \
     curl --proto '=https' -fsSL -o /tmp/copilot.tar.gz "${base}/copilot-linux-x64.tar.gz" && \

@@ -92,7 +92,7 @@ ENV AZURE_CLI_VERSION=2.94.1
 # dependency on ca-certificates-java populates Java's truststore, which jsign
 # needs for HTTPS calls to cloud KMS backends (e.g. Azure Key Vault).
 # renovate: datasource=custom.debian depName=openjdk-21-jre-headless versioning=deb
-ENV OPENJDK_VERSION=21.0.13+9-1~deb13u2
+ENV OPENJDK_VERSION=21.0.13.1+2-1~deb13u1
 
 # osslsigncode: independent Authenticode signature verification — jsign signs
 # but has no verify command of its own.

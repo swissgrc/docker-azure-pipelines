@@ -95,7 +95,7 @@ RUN base="https://get.helm.sh" && \
 
 # --- kubectl -------------------------------------------------------------
 # renovate: datasource=github-tags depName=kubernetes/kubernetes extractVersion=^v(?<version>.*)$
-ENV KUBECTL_VERSION=1.37.3
+ENV KUBECTL_VERSION=1.37.4
 
 RUN base="https://dl.k8s.io/release/v${KUBECTL_VERSION}/bin/linux/amd64" && \
     curl --proto '=https' -fsSL -o /tmp/kubectl "${base}/kubectl" && \
@@ -121,7 +121,7 @@ RUN base="https://github.com/Azure/kubelogin/releases/download/v${KUBELOGIN_VERS
 
 # --- PowerShell 7 --------------------------------------------------------
 # renovate: datasource=github-releases depName=PowerShell/PowerShell extractVersion=^v(?<version>.*)$
-ENV POWERSHELL_VERSION=7.7.0
+ENV POWERSHELL_VERSION=7.7.1
 
 RUN base="https://github.com/PowerShell/PowerShell/releases/download/v${POWERSHELL_VERSION}" && \
     curl --proto '=https' -fsSL -o /tmp/powershell.tar.gz \
