@@ -136,7 +136,7 @@ RUN install -m 0755 -d /etc/apt/keyrings && \
 
 # --- Claude CLI (bypasses install.sh for reproducibility ------------------
 # renovate: datasource=npm depName=@anthropic-ai/claude-code
-ENV CLAUDE_VERSION=2.1.351
+ENV CLAUDE_VERSION=2.1.352
 
 ENV CLAUDE_KEY_FINGERPRINT=31DDDE24DDFAB679F42D7BD2BAA929FF1A7ECACE
 # Anthropic's GCS distribution bucket. If this ever 403s, check the canonical
@@ -161,7 +161,7 @@ RUN GNUPGHOME="$(mktemp -d)" && export GNUPGHOME && \
 
 # --- Copilot CLI ----------------------------------------------------------
 # renovate: datasource=github-releases depName=github/copilot-cli extractVersion=^v(?<version>.*)$
-ENV COPILOT_VERSION=1.0.127
+ENV COPILOT_VERSION=1.0.128
 
 RUN base="https://github.com/github/copilot-cli/releases/download/v${COPILOT_VERSION}" && \
     curl --proto '=https' -fsSL -o /tmp/copilot.tar.gz "${base}/copilot-linux-x64.tar.gz" && \
